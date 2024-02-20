@@ -1,0 +1,1 @@
+Aquest UML explica els diferents estats del GameLevel. Al entrar a un Level podràs posar pausa i tornar Main Menu amb un botó de Return: Game Levels i High Scores. I per jugar hauras de fer un New Game al Main Menu. Als nivells podràs posar la pausa i tornar Main Menu amb un botó de Return. I per sortir del High Socres hi haurà un botó de return al Main Menu.
